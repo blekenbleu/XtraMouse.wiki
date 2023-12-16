@@ -5,5 +5,5 @@ It has a user interface for selecting the mouse to capture:
 
 Depending on the mouse, these properties are available:  
 ![SimHub ExtraMouse plugin properties](https://github.com/blekenbleu/XtraMouse/blob/main/Docs/Properties.png)  
-... and buttons also generate events:  
+... and captured mouse button events also generate SimHub events:  
 ![](https://github.com/blekenbleu/XtraMouse/blob/main/Docs/Events.png)
